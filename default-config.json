@@ -27,6 +27,6 @@
   ],
   "pageSelects": [
     { "label": "上架方式", "value": "买手申请上架" },
-    { "label": "商品系列", "param": "series", "default": "Dwellora", "forceWrite": true }
+    
   ]
 }
