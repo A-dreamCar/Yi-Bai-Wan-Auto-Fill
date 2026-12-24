@@ -1,0 +1,32 @@
+{
+  "enabled": true,
+  "version": 1,
+  "popupDefaults": {
+    "series": "Dwellora"
+  },
+  "requireNameClass": true,
+  "table": {
+    "headerLabel": "库存",
+    "columns": {
+      "code": { "label": "货号", "exclude": "SKU" },
+      "stock": { "label": "库存" },
+      "listing": { "label": "上架方式" }
+    }
+  },
+  "rowFields": [
+    { "type": "delta", "label": "建议采购价", "param": "price", "mode": "minus", "decimals": 2, "name": "价格" },
+    { "type": "delta", "label": "含包装重量", "param": "weight", "mode": "plus", "round": true, "name": "重量", "unit": "g" },
+    { "type": "dimensions", "label": "含包装尺寸", "params": ["length", "width", "height"], "name": "尺寸", "unit": "cm", "placeholders": ["长", "宽", "高"] }
+  ],
+  "rowValues": [
+    { "column": "code", "param": "nameClass", "name": "货号" },
+    { "column": "stock", "value": 5000, "name": "库存" }
+  ],
+  "rowSelects": [
+    { "column": "listing", "value": "买手申请上架", "name": "上架方式" }
+  ],
+  "pageSelects": [
+    { "label": "上架方式", "value": "买手申请上架" },
+    { "label": "商品系列", "param": "series", "default": "Dwellora", "forceWrite": true }
+  ]
+}
