@@ -26,6 +26,6 @@
     { "column": "listing", "value": "买手申请上架", "name": "上架方式" }
   ],
   "pageSelects": [
-    { "label": "上架方式", "value": "买手申请上架" },
+    { "label": "上架方式", "value": "买手申请上架" }
   ]
 }
